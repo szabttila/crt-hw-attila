@@ -16,3 +16,4 @@ terraform.rc
 
 # Exercise 3 — pre-built binaries
 excercise-3/rest_1.0_*
+excercise-3/minikube-linux-amd64
