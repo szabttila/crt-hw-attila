@@ -10,6 +10,8 @@ Deploys a Go REST service to a local Minikube cluster and exposes it on `localho
 | Minikube | https://minikube.sigs.k8s.io/docs/start |
 | kubectl | https://kubernetes.io/docs/tasks/tools |
 
+- **Minikube version:** Tested on v1.38.1. v1.35.0 has a broken `kube-registry-proxy` image digest and is not supported. 
+
 > If using Docker Desktop use WSL for every command
 
 ## Usage
@@ -27,6 +29,8 @@ The script will:
 4. Build and push the Docker image to the local registry
 5. Deploy the service to the cluster
 6. Forward `localhost:8080` to the running pod
+
+**IMPORTANT:** Minikube is using an addon for registry. On first run `connection refused` may happen on registry push; start `python3 setup.py` again after a few seconds — this is a known race condition which resolves itself within a minute.
 
 Once running, the endpoint is available at:
 
