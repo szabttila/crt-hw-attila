@@ -1,0 +1,5 @@
+aws_region  = "us-east-1"
+environment = "dev"
+bucket_name = "app-exc-backups"
+org_id      = "org-exc-id"
+account_id  = "123456789012"

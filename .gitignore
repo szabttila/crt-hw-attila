@@ -1,0 +1,18 @@
+# Terraform provider cache and state
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Terraform plan output, crash logs, local overrides
+*tfplan*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Exercise 3 — pre-built binaries
+excercise-3/rest_1.0_*

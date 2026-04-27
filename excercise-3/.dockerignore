@@ -1,0 +1,5 @@
+README.md
+setup.py
+k8s/
+rest_1.0_darwin_*
+rest_1.0_windows_*
